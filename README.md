@@ -62,20 +62,34 @@ and convert raw data into actionable business insights through data visualizatio
 # 📂 Project Files
 
 
+## 📂 Project Structure
+
+```text
+Amazon-E-commerce-Excel-Dashboard/
+│
+├── images/
+│   ├── Amazon Sales Dashboard.png
+│   ├── Combined Month & Region Analysis.png
+│   ├── Monthly Sales Analysis.png
+│   └── Region Wise Analysis.png
+│
+├── Amazon Ecommerce Sales.xlsx
+└── README.md
+```
 
 # 📸 Dashboard Preview
 # Main Dashboard
 
-<img width="1925" height="1116" alt="Dashboard" src="https://github.com/user-attachments/assets/de988d00-d571-4f73-bc16-ddd5552b18ce" />
+![Amazon Sales Dashboard](images/Amazon%20Sales%20Dashboard.png)
 
 # Monthly Sales Analysis
-<img width="2025" height="1118" alt="Monthly Sales Analysis" src="https://github.com/user-attachments/assets/8bdaa13c-181b-4765-bf6d-ac792e5010f1" />
+![Monthly Sales Analysis](images/Monthly%20Sales%20Analysis.png)
 
 # Regional Sales Analysis
-<img width="2025" height="1174" alt="Region-wise Analysis" src="https://github.com/user-attachments/assets/2ade7316-f2be-4f55-8f4c-2456144a47cf" />
+![Region Wise Analysis](images/Region%20Wise%20Analysis.png)
 
 # Combined Month & Region Analysis
-<img width="2025" height="1151" alt="Combined Month   Region Analysis" src="https://github.com/user-attachments/assets/80d0f861-77b9-4f4b-807b-b0eaea11c717" />
+![Combined Month & Region Analysis](images/Combined%20Month%20%26%20Region%20Analysis.png)
 
 # 📌 Conclusion
 This project demonstrates the use of Microsoft Excel for e-commerce sales analysis, KPI tracking, and interactive dashboard development. It provides insights into sales performance, regional trends, profitability, and payment preferences to support better business decisions.
